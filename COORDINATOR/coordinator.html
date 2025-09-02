@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trackmate Coordinator Dashboard</title>
+  <link rel="stylesheet" href="coordinator.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Trackmate</h2>
+      <p class="sub">Coordinator Portal</p>
+      <div class="profile">
+        <div class="avatar">👩‍🏫</div>
+        <div>
+          <h3>Dr. Maria Santos</h3>
+          <p>Computer Science Dept.</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#" class="active" data-section="overview">Overview</a>
+        <a href="#" data-section="students">Manage Students</a>
+        <a href="#" data-section="attendance">Review Attendance</a>
+        <a href="#" data-section="location">Location Monitor</a>
+        <a href="#" data-section="evaluation">Evaluate OJT</a>
+        <a href="#" data-section="reports">Reports</a>
+        <a href="#" class="logout">Logout</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Overview -->
+      <section id="overview" class="content-section active">
+        <header>
+          <div>
+            <h2>Welcome back, Dr. Santos!</h2>
+            <p>Here’s what’s happening with your OJT students today</p>
+          </div>
+          <div class="header-right">
+            <button id="emailBtn">📧 Email All</button>
+            <div id="clock"></div>
+          </div>
+        </header>
+        <section class="cards">
+          <div class="card"><h3>Total Students</h3><p id="totalStudents">0</p></div>
+          <div class="card"><h3>Active Today</h3><p id="activeStudents">0</p></div>
+          <div class="card"><h3>Pending Evaluations</h3><p id="pendingEval">0</p></div>
+          <div class="card"><h3>Late Arrivals</h3><p id="lateArrivals">0</p></div>
+        </section>
+      </section>
+
+      <!-- Manage Students -->
+      <section id="students" class="content-section">
+        <h2>Manage Students</h2>
+        <form id="studentForm">
+          <input type="text" id="studentName" placeholder="Student Name" required>
+          <input type="text" id="studentStatus" placeholder="Status (Active/Inactive)" required>
+          <button type="submit">Add Student</button>
+        </form>
+        <table>
+          <thead><tr><th>Name</th><th>Status</th><th>Action</th></tr></thead>
+          <tbody id="studentTable"></tbody>
+        </table>
+      </section>
+
+      <!-- Attendance -->
+      <section id="attendance" class="content-section">
+        <h2>Attendance Logs</h2>
+        <ul id="attendanceLogs"></ul>
+      </section>
+
+      <!-- Location -->
+      <section id="location" class="content-section">
+        <h2>Location Monitor</h2>
+        <p>Student current locations (sample data):</p>
+        <ul>
+          <li>John Doe – Cebu City</li>
+          <li>Maria Cruz – Mandaue City</li>
+          <li>Alex Santos – Lapu-Lapu City</li>
+        </ul>
+      </section>
+
+      <!-- Evaluation -->
+      <section id="evaluation" class="content-section">
+        <h2>OJT Evaluation</h2>
+        <form id="evaluationForm">
+          <input type="text" id="evalStudent" placeholder="Student Name" required>
+          <textarea id="evalRemarks" placeholder="Remarks" required></textarea>
+          <button type="submit">Submit Evaluation</button>
+        </form>
+        <ul id="evaluationList"></ul>
+      </section>
+
+      <!-- Reports -->
+      <section id="reports" class="content-section">
+        <h2>Reports</h2>
+        <button id="generateReport">📊 Generate Report</button>
+        <pre id="reportOutput"></pre>
+      </section>
+    </main>
+  </div>
+
+  <script src="coordinator.js"></script>
+</body>
+</html>

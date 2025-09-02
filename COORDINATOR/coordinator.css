@@ -1,0 +1,46 @@
+/* --- Keep previous CSS here --- */
+
+/* Content Sections */
+.content-section { display: none; }
+.content-section.active { display: block; }
+
+/* Student Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+th {
+  background: #3b3bb3;
+  color: white;
+}
+
+/* Forms */
+form {
+  margin: 15px 0;
+}
+form input, form textarea {
+  padding: 8px;
+  margin: 5px;
+}
+form button {
+  padding: 8px 12px;
+  background: #3b3bb3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Report Section */
+#reportOutput {
+  background: #f0f0ff;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OJT Monitor Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>OJT Monitor</h2>
+    <p class="sub">Coordinator Portal</p>
+
+    <div class="profile-card">
+      <div class="avatar">👩‍🏫</div>
+      <div>
+        <h3>Dr. Maria Santos</h3>
+        <p>Computer Science Dept.</p>
+        <div class="stats">
+          <span class="students">24 Students</span>
+          <span class="active">18 Active</span>
+        </div>
+      </div>
+    </div>
+
+    <ul class="menu">
+      <li class="active">📊 Overview</li>
+      <li>👥 Manage Students</li>
+      <li>📝 Review Attendance</li>
+      <li>📍 Location Monitor</li>
+      <li>📑 Evaluate OJT</li>
+      <li>📈 General Reports</li>
+    </ul>
+
+    <button class="logout">🚪 Logout</button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="topbar">
+      <h1>Welcome back, Dr. Santos!</h1>
+      <button id="openEmailModal">📧 Email All Students</button>
+      <span id="clock"></span>
+    </div>
+
+    <div class="cards">
+      <div class="card">Total Students <h2>24</h2></div>
+      <div class="card">Active Today <h2>18</h2></div>
+      <div class="card">Pending Evaluations <h2>6</h2></div>
+      <div class="card">Late Arrivals <h2>3</h2></div>
+    </div>
+
+    <!-- other dashboard sections -->
+  </div>
+
+  <!-- Modal -->
+  <div id="emailModal" class="modal">
+    <div class="modal-content">
+      <h2>Send Email to All Students</h2>
+      <div class="recipients">
+        <strong>Email Recipients</strong>
+        <p>This email will be sent to all 24 registered students in Computer Science department:</p>
+        <p class="emails">john@student.com, maria@student.com, alex@student.com, ...</p>
+      </div>
+
+      <label>Subject</label>
+      <input type="text" placeholder="Enter email subject">
+
+      <label>Message</label>
+      <textarea maxlength="500" placeholder="Enter your message to all students..."></textarea>
+      <small>Maximum 500 characters</small>
+
+      <label>Priority</label>
+      <select>
+        <option>Normal</option>
+        <option>High</option>
+        <option>Low</option>
+      </select>
+
+      <div class="modal-actions">
+        <button id="closeEmailModal" class="cancel">Cancel</button>
+        <button class="send">Send to All 24 Students</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
